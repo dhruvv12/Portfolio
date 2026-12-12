@@ -22,11 +22,39 @@ export class Experience {
 
   experiences: Experiences[] = [
     {
+  company: 'Software Healers',
+  position: 'Angular Developer',
+  duration: 'June 2025 - November 2026',
+  type: 'work',
+  current: True,
+  description: [
+    'Developed and maintained enterprise-level insurance applications for Allianz Malaysia using Angular and TypeScript',
+    'Implemented responsive and reusable UI components using Angular Material, HTML5, and SCSS',
+    'Worked on Angular version migrations, application enhancements, and REST API integrations',
+    'Developed complex business modules, including user group maintenance and hierarchical tree structures',
+    'Improved application maintainability through reusable component architecture and code optimization',
+    'Collaborated with international cross-functional teams in an Agile environment',
+    'Participated in code reviews, bug fixes, debugging, and pull request management'
+  ],
+  technologies: [
+    'Angular',
+    'TypeScript',
+    'JavaScript',
+    'RxJS',
+    'Angular Material',
+    'HTML5',
+    'SCSS',
+    'REST APIs',
+    'Git',
+    'Agile'
+  ]
+},
+    {
       company: 'Sanglob Business Services',
       position: 'Frontend Developer (Angular)',
-      duration: 'July 2025 - Present',
+      duration: 'July 2025 - March 2026',
       type: 'work',
-      current: true,
+      current: False,
       description: [
         'Developing MACK (Managing Content & Knowledge) platform using Angular and TypeScript for enterprise content management',
         'Implementing responsive UI components with Material Design, improving user workflow efficiency',
@@ -68,7 +96,7 @@ export class Experience {
   stats = [
     {
       icon: 'calendar-check',
-      value: '3+',
+      value: '4+',
       label: 'Years Experience',
       color: '#0dcaf0'
     },
