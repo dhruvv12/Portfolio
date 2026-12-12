@@ -79,7 +79,7 @@ export class Home implements OnInit, OnDestroy {
   downloadResume() {
     const link = document.createElement('a');
     link.href = 'Resume.pdf';
-    link.download = 'Dhruv-Gyani-Resume.pdf';
+    link.download = 'Dhruv_Gyani_Angular_Developer.pdf';
     link.click();
   }
 }
