@@ -26,7 +26,7 @@ export class Experience {
   position: 'Angular Developer',
   duration: 'June 2025 - November 2026',
   type: 'work',
-  current: True,
+  current: true,
   description: [
     'Developed and maintained enterprise-level insurance applications for Allianz Malaysia using Angular and TypeScript',
     'Implemented responsive and reusable UI components using Angular Material, HTML5, and SCSS',
@@ -54,7 +54,7 @@ export class Experience {
       position: 'Frontend Developer (Angular)',
       duration: 'July 2025 - March 2026',
       type: 'work',
-      current: False,
+      current: false,
       description: [
         'Developing MACK (Managing Content & Knowledge) platform using Angular and TypeScript for enterprise content management',
         'Implementing responsive UI components with Material Design, improving user workflow efficiency',
