@@ -22,7 +22,7 @@ export class About {
   highlights = [
     {
       icon: 'clock-history',
-      title: '3+ Years',
+      title: '4+ Years',
       description: 'Professional Experience'
     },
     {
