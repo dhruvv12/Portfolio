@@ -23,6 +23,35 @@ interface Project {
 export class Projects {
   projects: Project[] = [
     {
+  title: 'Allianz Malaysia – Insurance Platform',
+  description: 'Enterprise-level insurance platform designed to manage insurance products, business operations, and administrative workflows using Angular and TypeScript',
+  features: [
+    'Developed and maintained enterprise-level insurance application modules',
+    'Worked on Angular version migrations and application modernization',
+    'Implemented User Group Maintenance with hierarchical tree structures',
+    'Developed responsive UI components based on Figma designs',
+    'Worked on insurance product migration and business workflow enhancements',
+    'Integrated REST APIs and implemented reusable component architecture',
+    'Resolved application bugs and improved code maintainability',
+    'Collaborated with international cross-functional teams in an Agile environment'
+  ],
+  technologies: [
+    'Angular',
+    'TypeScript',
+    'JavaScript',
+    'RxJS',
+    'Angular Material',
+    'REST APIs',
+    'HTML5',
+    'SCSS',
+    'Git'
+  ],
+  icon: 'shield-check',
+  gradient: 'linear-gradient(135deg, #003781 0%, #0078D4 100%)',
+  category: 'Insurance',
+  isPrivate: true
+},
+    {
       title: 'MACK (Managing Content & Knowledge)',
       description: 'Enterprise business management platform built with Angular and TypeScript',
       features: [
